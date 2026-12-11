@@ -1,0 +1,8 @@
+submission,family,public_score,private_score,selected_for_final,note
+Candidate retry3600,candidate,0.00,0.00,no,first candidate
+Hardened keep-alive A,V5,29.75,32.63,yes,"keep-alive RESET during model load, 2h retry, no give-up"
+Hardened keep-alive B,V5,19.63,26.19,no,same build
+V5 re-run R1,V5,25.20,29.05,no,"identical code, variance draw"
+V6 draw 1 (Oct 28),V6,30.17,36.43,yes,"V5 + solved-level memory; final submission"
+V6 draw 2 (Oct 29),V6,27.87,37.49,no,byte-identical re-run of V6
+V6 draw 3 (Nov 2),V6,4.54,7.68,no,byte-identical re-run of V6
