@@ -38,7 +38,7 @@ In the Kaggle competition, each submission is a notebook that Kaggle re-runs on 
 
 ## 2. Approach
 
-We keep the public **Franzen Milestone 2** agent unchanged and add two layers on top.
+We keep the public **ARC-AGI-3 Milestone 2** baseline agent ([public notebook](https://www.kaggle.com/code/dfranzen/arc-agi-3-milestone-2-solution), Apache-2.0) unchanged and add two layers on top.
 
 **V5: reliability patches.** Long unattended runs failed before the agent did. V5 adds:
 - a keep-alive RESET every 300 s while the model loads,
@@ -156,7 +156,7 @@ Kiran Kumar S and Nandan Mallikarjuna contributed equally to the design, impleme
 
 ## 10. Acknowledgments
 
-- **Daniel Franzen and Tufa Labs** for the public [ARC-AGI-3 Milestone 2 Solution](https://www.kaggle.com/code/dfranzen/arc-agi-3-milestone-2-solution) (Apache-2.0), which our notebook is built on.
+- The public [ARC-AGI-3 Milestone 2 Solution](https://www.kaggle.com/code/dfranzen/arc-agi-3-milestone-2-solution) notebook (Apache-2.0), which our notebook is built on.
 - **lalalia9 and rellik13** for the M85 solved-level memory notebook (CC BY 4.0) that inspired SLM.
 - **The ARC Prize Foundation and Kaggle** for running the competition.
 
