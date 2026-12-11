@@ -11,8 +11,17 @@ Our entry to **ARC Prize 2026 (ARC-AGI-3)** on Kaggle. A small, auditable memory
 
 **Result:** private score **36.43**, **131st of 4,923 teams**, **silver medal**.
 
+<p align="center">
+  <a href="https://www.kaggle.com/certification/competitions/kirankumar953/arc-prize-2026-arc-agi-3">
+    <img src="https://storage.googleapis.com/kaggle-competition-certificates/37470303/d89adb07c1b8eea1a33b7ce3d4cac8d6.png" alt="Kaggle Certificate of Achievement: Competition Silver Medalist, placed 131st of 4,923 teams, ARC Prize 2026 - ARC-AGI-3" width="760">
+  </a>
+  <br>
+  <em>Official Kaggle certificate. Click it to verify on Kaggle. Kaggle issues it to the account that submitted the entry (Kiran Kumar S).</em>
+</p>
+
 | | Link |
 |---|---|
+| Kaggle certificate (verify) | [kaggle.com/certification/competitions/kirankumar953/arc-prize-2026-arc-agi-3](https://www.kaggle.com/certification/competitions/kirankumar953/arc-prize-2026-arc-agi-3) |
 | Paper (PDF) | [paper/Solved-Level-Memory-Augmentation-ARC-AGI-3.pdf](paper/Solved-Level-Memory-Augmentation-ARC-AGI-3.pdf) |
 | Paper source (LaTeX, IEEE format) | [paper/Solved-Level-Memory-Augmentation-ARC-AGI-3-source.zip](paper/Solved-Level-Memory-Augmentation-ARC-AGI-3-source.zip) |
 | Runnable notebook (Kaggle, Version 6) | [kaggle.com/code/kirankumar953/arc-agi-3-milestone-2-solution](https://www.kaggle.com/code/kirankumar953/arc-agi-3-milestone-2-solution) |
