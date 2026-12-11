@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. Both authors contributed equally."
+title: "Solved-Level Memory Augmentation for ARC-AGI-3: A Practical Study in Competitive LLM-Based Puzzle Solving"
+type: software
+authors:
+  - given-names: "Kiran Kumar"
+    family-names: "S"
+    email: "kirankumar953863@gmail.com"
+    affiliation: "Independent Researcher, Bengaluru, India"
+  - given-names: "Nandan"
+    family-names: "Mallikarjuna"
+    email: "nandan555@nmstudios.ai"
+    affiliation: "Yeshiva University, New York City, USA"
+date-released: 2026-12-12
+repository-code: "https://github.com/kiran-kumars953/solved-level-memory-arc-agi-3"
+url: "https://www.kaggle.com/code/kirankumar953/arc-agi-3-milestone-2-solution"
+license: Apache-2.0
+keywords:
+  - ARC-AGI-3
+  - ARC Prize 2026
+  - LLM agents
+  - agent memory
+  - abstraction and reasoning
+preferred-citation:
+  type: report
+  title: "Solved-Level Memory Augmentation for ARC-AGI-3: A Practical Study in Competitive LLM-Based Puzzle Solving"
+  authors:
+    - given-names: "Kiran Kumar"
+      family-names: "S"
+    - given-names: "Nandan"
+      family-names: "Mallikarjuna"
+  year: 2026
+  notes: "Equal contribution."
